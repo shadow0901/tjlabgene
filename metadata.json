@@ -1,0 +1,5 @@
+{
+  "name": "CellxGene Clone",
+  "description": "A replica of the CZ CELLxGENE Discover Datasets browser, featuring a complex faceted search interface and responsive data visualization.",
+  "requestFramePermissions": []
+}
